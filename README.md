@@ -46,4 +46,27 @@ L'import du plugin doit venir après celui du thème.
 
 ### Mixin
 
-`hero-with-wide-image` contient tous les styles du plugin. Il permet de choisir les pages concernées (voir « Utilisation »).
+`hero-with-wide-image` contient tous les styles du plugin. Il permet de choisir les pages concernées.
+
+Par exemple, pour l'appliquer au single des projets : 
+
+```
+.projects__page
+    @include hero-with-wide-image
+```
+
+Il ne faut pas oublier de changer la configuration de la taille d'image dans `config/_default/config.yaml`
+
+```
+params:
+  image_sizes:
+    sections:
+      projects:
+        hero_single:
+          mobile: 480
+          tablet: 1200
+          desktop: 1440
+          additionnal:
+            - rule: "min-width: 1560px"
+              size: 1980
+```
