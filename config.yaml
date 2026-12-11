@@ -1,0 +1,12 @@
+_merge: deep
+params:
+  image_sizes:
+    sections:
+      home:
+        hero:
+          mobile: 480
+          tablet: 1200
+          desktop: 1440
+          additionnal:
+            - rule: "min-width: 1560px"
+              size: 1980
