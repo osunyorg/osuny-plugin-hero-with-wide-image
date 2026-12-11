@@ -18,6 +18,9 @@ theme:
   - osuny-plugin-hero-with-wide-image
 ```
 
+L'ordre compte : le plugin doit être déclaré après `osuny` pour pouvoir surcharger ou compléter le thème.
+
+
 ### Appeler le fichier
 
 Dans `assets/sass/main.sass` : 
@@ -27,7 +30,20 @@ Dans `assets/sass/main.sass` :
 @import "osuny-plugin-hero-with-wide-image"
 ```
 
+L'import du plugin doit venir après celui du thème.
+
+
 ### Options
 
 
-TODO : documentation et screenshots
+### Variables Sass
+
+| Variable | Valeur par défaut | Description |
+| -------- | ----------------- | ----------- |
+| `$plugin-hero-with-wide-image-full` | `true` | Si `true`, l'image déborde du conteneur sur toute la largeur de la grille (marges négatives). Si `false`, elle reste à la largeur du conteneur. Ne s'applique qu'à partir du breakpoint `desktop`. |
+| `$plugin-hero-with-wide-image-aspect-ratio` | `21/9` | Ratio de l'image, recadrée avec `object-fit: cover`. Ne s'applique qu'à partir du breakpoint `desktop`. |
+
+
+### Mixin
+
+`hero-with-wide-image` contient tous les styles du plugin. Il permet de choisir les pages concernées (voir « Utilisation »).
