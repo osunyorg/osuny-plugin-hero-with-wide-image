@@ -30,3 +30,4 @@ Dans `assets/sass/main.sass` :
 ### Options
 
 
+TODO : documentation et screenshots
