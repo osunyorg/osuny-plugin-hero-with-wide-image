@@ -8,7 +8,7 @@ $plugin-hero-with-wide-image-aspect-ratio: 21/9
                 .content
                     padding-top: 0
                     display: flex
-                    flex-direction: column-reverse
+                    flex-direction: column
                     .hero-text
                         margin-top: $spacing-3
                     @include media-breakpoint-up(desktop)
@@ -17,6 +17,7 @@ $plugin-hero-with-wide-image-aspect-ratio: 21/9
                             padding-bottom: 0
                             width: 100%
                         figure
+                            order: -1
                             @if $plugin-hero-with-wide-image-full
                                 margin-left: var(--grid-gutter-negative)
                                 margin-right: var(--grid-gutter-negative)
