@@ -1,5 +1,8 @@
 # Osuny Hero with wide image
 
+<img width="994" height="754" alt="image" src="https://github.com/user-attachments/assets/6f7f99ee-1253-4e73-ab53-cf97d7718312" />
+
+
 ## Installation
 
 ### Ajouter le submodule
